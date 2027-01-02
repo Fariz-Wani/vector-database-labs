@@ -186,7 +186,6 @@ def display_metadata_results(results):
             f"{metadata['location']}"
         )
 
-
 # Demonstrate different employee search operations
 def perform_advanced_search(collection):
 
